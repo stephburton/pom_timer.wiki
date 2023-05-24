@@ -30,3 +30,6 @@
   - References to files are now relative
   - Created an alert sound and replaced the system alert used previously
   - Differentiated between errors resulting from users cancelling the timer and other errors
+
+### May 24, 2023
+- Fixed a bug I found while trying to run the pom timer for 25 minutes. A brief description can be found in [this PR](https://github.com/stephburton/pom_timer/pull/11). A more detailed description of my troubleshooting process will be posted within the next two days.
